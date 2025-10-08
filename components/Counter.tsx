@@ -11,7 +11,7 @@ export const Counter = ({count, maxCount, setCount}: CounterProps) => {
     const buttonComponent = <button onClick={increment} type="button">Click to Increment</button>;
     const countDisplay = <p>Count = {count}</p>
     return (
-        <div style={{paddingBottom: '100px'}}>
+        <div>
             {buttonComponent}
             {countDisplay}
         </div>
